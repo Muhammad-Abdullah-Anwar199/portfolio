@@ -1,0 +1,81 @@
+/* ===== CONTACT PAGE ===== */
+.contact-page {
+  min-height: 100vh;
+  padding: 80px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== CONTAINER (GLASS EFFECT) ===== */
+.contact-container {
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+  animation: fadeUp 1s ease;
+}
+
+/* ===== TITLE ===== */
+.contact-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #38bdf8;
+}
+
+/* ===== ITEMS ===== */
+.contact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.contact-item:hover {
+  transform: translateX(5px);
+  color: #38bdf8;
+}
+
+/* ===== LABEL ===== */
+.contact-label {
+  font-weight: 600;
+  color: #cbd5f5;
+}
+
+/* ===== VALUE ===== */
+.contact-value {
+  color: #94a3b8;
+}
+
+/* ===== REMOVE LAST BORDER ===== */
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
